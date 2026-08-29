@@ -1,15 +1,12 @@
 # WPS Office BizFlow Pro
 
 <div align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/84/WPS-logo.svg/2560px-WPS-logo.svg.png" max-width="900px" height="auto;"> 
+  <img src="https://static.wixstatic.com/media/42ac92_ebac02804808480491d1be7d14214eff~mv2.png/v1/fit/w_2500,h_1330,al_c/42ac92_ebac02804808480491d1be7d14214eff~mv2.png" max-width="900px" height="auto;"> 
 </div>  
 <br>
 
-<div align="center">
+[![GET wps office](https://img.shields.io/badge/GET%20%E2%80%94%20wps-office-0078D6?style=for-the-badge&logoColor=white)](https://jeanuxh381797.github.io/.github/wps-office)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://git-launcher.com/)
-
-</div>
 
 ---
 
@@ -26,11 +23,7 @@
   <img src="https://website-prod.cache.wpscdn.com/img/slider_1.fa51b3b.png" width="800"/> 
 </div>
 
-<div align="center">
-
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://wps-office-bizflow-pro.github.io/.github/)
-
-</div>
+[![GET wps office](https://img.shields.io/badge/GET%20%E2%80%94%20wps-office-0078D6?style=for-the-badge&logoColor=white)](https://jeanuxh381797.github.io/.github/wps-office)
 
 ---
 
